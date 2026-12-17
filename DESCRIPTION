@@ -1,0 +1,20 @@
+Package: AHreg
+Type: Package
+Title: Average Hazard Regression for Censored and Left-Truncated Data
+Version: 0.1.0
+Authors@R: c(
+    person("Shuyu", "Chen", email = "1724469119@qq.com", role = "aut"),
+    person("Zheng", "Chen", email = "zheng-chen@hotmail.com",
+           role = "cre")
+    )
+Description: Fits average hazard regression models with log or identity links.
+    The implementation supports right-censored data and left-truncated,
+    right-censored data. Censoring and observation weights can be estimated
+    separately within groups defined by categorical covariates. Inference uses
+    the censoring-weight influence function for right-censored data and a
+    simple sandwich variance for left-truncated data.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: stats, survival
+NeedsCompilation: no
