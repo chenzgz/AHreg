@@ -57,12 +57,7 @@ If entry or censoring patterns differ by age, estimate observation weights separ
 tau <- 13
 hiv$age_group <- cut(hiv$age.inf, c(-Inf, 30, 40, Inf),
                      right = FALSE, labels = c("<30", "30-39", "40+"))
-
-# Check how many people in each group are still at risk at the horizon.
-with(hiv, table(age_group, at_risk = entry.time < tau & death.time >= tau))
 ```
-
-Inspect the `TRUE` column. Small risk sets can lead to unstable weights. Check support throughout the window, especially near the time origin for delayed-entry data.
 
 ### 3. Fit the model
 
